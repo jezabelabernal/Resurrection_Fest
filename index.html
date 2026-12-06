@@ -270,7 +270,10 @@
                             2006–2026 (Todo)
                         </button>
                         <button id="btn-range-early" onclick="setTimeRange('early')" class="px-2.5 py-1.5 rounded text-xs font-semibold transition text-gray-400 hover:text-white cursor-pointer">
-                            2006–2010 (Primeros 5 Años)
+                            2006–2010 (Primeros 5)
+                        </button>
+                        <button id="btn-range-mid" onclick="setTimeRange('mid')" class="px-2.5 py-1.5 rounded text-xs font-semibold transition text-gray-400 hover:text-white cursor-pointer">
+                            2011–2015 (Siguientes 5)
                         </button>
                         <button id="btn-range-modern" onclick="setTimeRange('modern')" class="px-2.5 py-1.5 rounded text-xs font-semibold transition text-gray-400 hover:text-white cursor-pointer">
                             2015–2026 (Gran Formato)
@@ -294,16 +297,16 @@
 
             <div class="mt-4 pt-4 border-t border-res-border/70 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs text-gray-400">
                 <div class="flex items-start gap-2 res-info-box p-2.5 rounded">
-                    <span class="px-1.5 py-0.5 rounded bg-res-gold/15 text-res-gold font-mono font-bold border border-res-gold/35 shrink-0">2006–07</span>
-                    <span>Arranque en Viveiro (18 nov 2006 con Sick of It All, Walls of Jericho y Anal Hard; 17–18 ago 2007 en Celeiro).</span>
+                    <span class="px-1.5 py-0.5 rounded bg-res-gold/15 text-res-gold font-mono font-bold border border-res-gold/35 shrink-0">2006–10</span>
+                    <span>Primeros 5 años: arranque en 2006 con Sick of It All, crecimiento en Celeiro y estreno de los 3 días en 2010 con Down y Cro-Mags.</span>
                 </div>
                 <div class="flex items-start gap-2 res-info-box p-2.5 rounded">
-                    <span class="px-1.5 py-0.5 rounded bg-res-crimson/20 text-red-400 font-mono font-bold border border-res-crimson/40 shrink-0">2008–10</span>
-                    <span>Crecimiento en Celeiro: The Toy Dolls, Mad Caddies, Napalm Death, Madball (2009) y el salto a 3 días en 2010 con Down y Cro-Mags.</span>
+                    <span class="px-1.5 py-0.5 rounded bg-res-crimson/20 text-red-400 font-mono font-bold border border-res-crimson/40 shrink-0">2011–15</span>
+                    <span>Siguientes 5 años: cartel de 42 bandas en 2011, expansión del metalcore, thrash y stoner, hasta el salto de 2015 con Korn y Motörhead.</span>
                 </div>
                 <div class="flex items-start gap-2 res-info-box p-2.5 rounded">
-                    <span class="px-1.5 py-0.5 rounded bg-res-gold/15 text-res-gold font-mono font-bold border border-res-gold/35 shrink-0">2015–19</span>
-                    <span>Salto masivo de público y grandes cabezas de cartel internacionales (Slipknot, Korn, Iron Maiden, Ghost).</span>
+                    <span class="px-1.5 py-0.5 rounded bg-res-gold/15 text-res-gold font-mono font-bold border border-res-gold/35 shrink-0">2016–19</span>
+                    <span>Consolidación como macrofestival con Iron Maiden, Rammstein, Kiss y Slipknot superando las 100.000 visitas en Viveiro.</span>
                 </div>
                 <div class="flex items-start gap-2 res-info-box p-2.5 rounded">
                     <span class="px-1.5 py-0.5 rounded bg-sky-950/80 text-sky-300 font-mono font-bold border border-sky-700/50 shrink-0">2020–26</span>
@@ -445,7 +448,10 @@
                             Histórico (2006–2026)
                         </button>
                         <button id="btn-genre-era-classic" onclick="setGenreEra('classic')" class="px-2.5 py-1.5 rounded text-xs font-semibold text-gray-400 hover:text-white transition cursor-pointer">
-                            Primeros 5 Años (2006–2010)
+                            2006–2010
+                        </button>
+                        <button id="btn-genre-era-mid" onclick="setGenreEra('mid')" class="px-2.5 py-1.5 rounded text-xs font-semibold text-gray-400 hover:text-white transition cursor-pointer">
+                            2011–2015
                         </button>
                         <button id="btn-genre-era-modern" onclick="setGenreEra('modern')" class="px-2.5 py-1.5 rounded text-xs font-semibold text-gray-400 hover:text-white transition cursor-pointer">
                             Gran Formato (2015–2026)
@@ -525,7 +531,10 @@
                         Top Histórico (2006–2026)
                     </button>
                     <button id="btn-rank-early" onclick="setBandRankingFilter('early')" class="px-3 py-1.5 rounded text-xs font-semibold text-gray-400 hover:text-white transition cursor-pointer">
-                        Primeros 5 Años (2006–2010)
+                        2006–2010
+                    </button>
+                    <button id="btn-rank-mid" onclick="setBandRankingFilter('mid')" class="px-3 py-1.5 rounded text-xs font-semibold text-gray-400 hover:text-white transition cursor-pointer">
+                        2011–2015
                     </button>
                     <button id="btn-rank-modern" onclick="setBandRankingFilter('modern')" class="px-3 py-1.5 rounded text-xs font-semibold text-gray-400 hover:text-white transition cursor-pointer">
                         Gran Formato (2015–2026)
@@ -599,8 +608,9 @@
                         class="px-3 py-2 bg-res-black border border-res-border rounded text-xs sm:text-sm text-gray-200 focus:outline-none focus:border-res-gold transition cursor-pointer"
                     >
                         <option value="ALL">Todas las Etapas</option>
-                        <option value="early">2006–2010 (Primeros 5 Años)</option>
-                        <option value="modern">2015–2026 (Gran Formato)</option>
+                        <option value="early">2006–2010 (Primeros 5)</option>
+                        <option value="mid">2011–2015 (Siguientes 5)</option>
+                        <option value="modern">2016–2026 (Etapa Reciente)</option>
                     </select>
                 </div>
             </div>
@@ -649,16 +659,21 @@
 
     <script>
         const historicalData = [
+            // --- Primeros 5 años (2006–2010) ---
             { year: '2006', era: 'early', attendanceTotal: 2000, ticketsSold: 2000, bands: 7, rained: false, weatherLevel: 1, weatherLabel: 'Seco / Otoño Costero', weatherNote: 'Celebrado el 18 de noviembre de 2006 en Viveiro.', note: 'I Edición (18 nov 2006 en Viveiro): Sick of It All, Walls of Jericho, Twenty Fighters, Anal Hard, Ofensiva, The Band Apart y Sound of Silence.' },
             { year: '2007', era: 'early', attendanceTotal: 3500, ticketsSold: 3500, bands: 14, rained: true, weatherLevel: 2, weatherLabel: 'Variable / Brisa Atlántica', weatherNote: '17 y 18 de agosto de 2007 en el campo de fútbol de Celeiro (Viveiro).', note: 'II Edición (17–18 ago 2007 en Celeiro, Viveiro): consolidación de la escena hardcore, punk y metal.' },
             { year: '2008', era: 'early', attendanceTotal: 5500, ticketsSold: 5500, bands: 22, rained: false, weatherLevel: 1, weatherLabel: 'Seco / Sol y Brisa', weatherNote: '1 y 2 de agosto de 2008 en Viveiro.', note: 'III Edición (1–2 ago 2008 en Viveiro): crecimiento del cartel y presencia estatal e internacional como Soziedad Alkoholika.' },
             { year: '2009', era: 'early', attendanceTotal: 9000, ticketsSold: 8500, bands: 24, rained: true, weatherLevel: 2, weatherLabel: 'Variable / Nubes Bajas', weatherNote: '31 de julio y 1 de agosto de 2009 en el campo de fútbol de Celeiro (Viveiro).', note: 'IV Edición (31 jul – 1 ago 2009 en Celeiro): The Toy Dolls, Mad Caddies, Napalm Death, Madball, H2O, Strike Anywhere, Ratos de Porao y Berri Txarrak.' },
             { year: '2010', era: 'early', attendanceTotal: 14000, ticketsSold: 12500, bands: 36, rained: false, weatherLevel: 1, weatherLabel: 'Seco / Templado', weatherNote: '29–31 de julio de 2010 en Viveiro (estreno de formato de 3 días).', note: 'V Edición (29–31 jul 2010 en Viveiro): primer formato de tres días con Down, Cro-Mags, Sick of It All, Angelus Apatrida y Berri Txarrak.' },
-            { year: '2011', era: 'mid', attendanceTotal: 19000, ticketsSold: 17000, bands: 52, rained: true, weatherLevel: 3, weatherLabel: 'Lluvia Puntual / Fresco', weatherNote: 'Episodios de lluvia en la costa lucense durante el fin de semana.', note: 'Expansión de cartel y público llegado de toda España y Portugal.' },
-            { year: '2012', era: 'mid', attendanceTotal: 26000, ticketsSold: 23000, bands: 60, rained: false, weatherLevel: 1, weatherLabel: 'Seco / Cálido Suave', weatherNote: 'Jornadas veraniegas estables en Viveiro.', note: 'Crecimiento sostenido en asistencia y presencia de bandas internacionales.' },
-            { year: '2013', era: 'mid', attendanceTotal: 35000, ticketsSold: 31000, bands: 68, rained: false, weatherLevel: 1, weatherLabel: 'Seco / Templado', weatherNote: 'Clima favorable de julio en A Mariña Lucense.', note: 'Consolidación como uno de los grandes festivales de rock/metal de la península.' },
-            { year: '2014', era: 'mid', attendanceTotal: 48000, ticketsSold: 42000, bands: 76, rained: true, weatherLevel: 2, weatherLabel: 'Variable / Brisa Marina', weatherNote: 'Alternancia de claros y nubes con brisa del Cantábrico.', note: 'Gran impulso de público previo a la etapa de macrofestival.' },
-            { year: '2015', era: 'modern', attendanceTotal: 64000, ticketsSold: 56000, bands: 85, rained: false, weatherLevel: 1, weatherLabel: 'Seco / Verano Suave', weatherNote: 'Ambiente veraniego agradable en Viveiro.', note: 'X Aniversario con Korn, Motörhead y un notable salto de asistencia.' },
+
+            // --- Siguientes 5 años (2011–2015) ---
+            { year: '2011', era: 'mid', attendanceTotal: 19000, ticketsSold: 17000, bands: 42, rained: true, weatherLevel: 3, weatherLabel: 'Lluvia Puntual / Fresco', weatherNote: '28–30 de julio de 2011 en el campo de fútbol de Celeiro (Viveiro).', note: 'VI Edición (2011 en Celeiro): cartel cerrado con 42 bandas, expansión del metalcore y hardcore en Viveiro.' },
+            { year: '2012', era: 'mid', attendanceTotal: 26000, ticketsSold: 23000, bands: 54, rained: false, weatherLevel: 1, weatherLabel: 'Seco / Cálido Suave', weatherNote: '2, 3 y 4 de agosto de 2012 en Viveiro.', note: 'VII Edición (2–4 ago 2012 en Viveiro): mayor amplitud estilística con Parkway Drive, Kvelertak, Su Ta Gar y Soziedad Alkoholika.' },
+            { year: '2013', era: 'mid', attendanceTotal: 35000, ticketsSold: 31000, bands: 64, rained: false, weatherLevel: 1, weatherLabel: 'Seco / Templado', weatherNote: '1–3 de agosto de 2013 en Viveiro.', note: 'VIII Edición (2013 en Viveiro): consolidación de grandes nombres internacionales y estatales como Gojira, Crisix y Berri Txarrak.' },
+            { year: '2014', era: 'mid', attendanceTotal: 48000, ticketsSold: 42000, bands: 72, rained: true, weatherLevel: 2, weatherLabel: 'Variable / Brisa Marina', weatherNote: '31 de julio, 1 y 2 de agosto de 2014 en Viveiro.', note: 'IX Edición (31 jul – 2 ago 2014 en Viveiro): impulso de asistencia con Down, The Toy Dolls, Mad Caddies y Cannibal Corpse.' },
+            { year: '2015', era: 'mid', attendanceTotal: 64000, ticketsSold: 56000, bands: 85, rained: false, weatherLevel: 1, weatherLabel: 'Seco / Verano Suave', weatherNote: '16, 17 y 18 de julio de 2015 en Viveiro.', note: 'X Edición / Aniversario (16–18 jul 2015 en Viveiro): salto de escala con Korn, Motörhead, Architects, Mastodon y Behemoth.' },
+
+            // --- Etapa posterior (2016–2026) ---
             { year: '2016', era: 'modern', attendanceTotal: 78000, ticketsSold: 68000, bands: 92, rained: true, weatherLevel: 2, weatherLabel: 'Variable / Humedad Costera', weatherNote: 'Nubosidad variable y fresco nocturno junto al mar.', note: 'Iron Maiden y Volbeat encabezando una edición de fuerte proyección internacional.' },
             { year: '2017', era: 'modern', attendanceTotal: 85000, ticketsSold: 74000, bands: 96, rained: false, weatherLevel: 1, weatherLabel: 'Seco / Sol y Brisa', weatherNote: 'Jornadas secas con temperaturas suaves en Viveiro.', note: 'Rammstein, Sabaton y Dropkick Murphys en un cartel de gran amplitud.' },
             { year: '2018', era: 'modern', attendanceTotal: 92000, ticketsSold: 80000, bands: 102, rained: false, weatherLevel: 1, weatherLabel: 'Seco / Templado', weatherNote: 'Verano estable y agradable en la costa gallega.', note: 'Kiss, Prophets of Rage y Ghost liderando el cartel en Celeiro.' },
@@ -757,6 +772,48 @@
                     bands: ['Berri Txarrak', 'The Band Apart', 'Ofensiva']
                 }
             ],
+            mid: [
+                {
+                    name: 'Punk, Hardcore & Skate Punk',
+                    shortName: 'Punk / Hardcore',
+                    percentage: 28.0,
+                    color: '#d91e2a',
+                    desc: 'Entre 2011 y 2015 el punk y el hardcore siguen siendo pilares junto al crecimiento del resto de escenas.',
+                    bands: ['Berri Txarrak', 'H2O', 'Strike Anywhere', 'Madball']
+                },
+                {
+                    name: 'Metalcore, Deathcore & Modern Metal',
+                    shortName: 'Metalcore / Modern',
+                    percentage: 24.0,
+                    color: '#ea580c',
+                    desc: 'Auge del metalcore y el metal moderno con Parkway Drive, Trivium y Architects.',
+                    bands: ['Parkway Drive', 'Trivium', 'Architects', 'Knuckledust']
+                },
+                {
+                    name: 'Heavy, Thrash & Groove Metal',
+                    shortName: 'Heavy / Thrash / Groove',
+                    percentage: 21.0,
+                    color: '#f59e0b',
+                    desc: 'Consolidación del thrash y groove con Gojira, Crisix, Vita Imana y Su Ta Gar.',
+                    bands: ['Gojira', 'Crisix', 'Vita Imana', 'Su Ta Gar']
+                },
+                {
+                    name: 'Death, Black & Metal Extremo',
+                    shortName: 'Death / Black / Extremo',
+                    percentage: 15.0,
+                    color: '#881337',
+                    desc: 'Mayor peso del death y metal extremo con Cannibal Corpse y Behemoth.',
+                    bands: ['Cannibal Corpse', 'Behemoth', 'Napalm Death']
+                },
+                {
+                    name: 'Rock, Stoner, Doom & Alternativo',
+                    shortName: 'Rock / Stoner / Alt.',
+                    percentage: 12.0,
+                    color: '#10b981',
+                    desc: 'Llegada de bandas de stoner, sludge y rock alternativo como Mastodon y Kvelertak.',
+                    bands: ['Mastodon', 'Kvelertak', 'Down']
+                }
+            ],
             modern: [
                 {
                     name: 'Metalcore, Deathcore & Modern Metal',
@@ -810,47 +867,49 @@
         };
 
         const historicalBands = [
-            // --- Bandas clave de los primeros 5 años (2006–2010) y trayectoria ---
-            { name: 'Sick of It All', country: 'EE. UU.', genre: 'Punk Hardcore', genreFull: 'Hardcore Punk', debut: 2006, count: 4, countEarly: 2, countModern: 2, stage: 'early', note: 'Cabeza de cartel de la I Edición (18 nov 2006) en Viveiro y regreso en 2010.', highlights: '2006, 2010, 2014, 2018' },
-            { name: 'Walls of Jericho', country: 'EE. UU.', genre: 'Metalcore', genreFull: 'Metalcore / Hardcore', debut: 2006, count: 2, countEarly: 2, countModern: 0, stage: 'early', note: 'Presentes en la edición inaugural de 2006 y en el cartel de 2009 en Celeiro.', highlights: '2006, 2009' },
-            { name: 'Anal Hard', country: 'España', genre: 'Heavy Thrash', genreFull: 'Hardcore / Thrash Metal', debut: 2006, count: 2, countEarly: 1, countModern: 1, stage: 'early', note: 'Banda de Viveiro presente desde el primer festival en 2006.', highlights: '2006, 2015' },
-            { name: 'Twenty Fighters', country: 'España', genre: 'Punk Hardcore', genreFull: 'Hardcore Punk', debut: 2006, count: 1, countEarly: 1, countModern: 0, stage: 'early', note: 'Participación en la I Edición de Viveiro (18 de noviembre de 2006).', highlights: '2006' },
-            { name: 'Ofensiva', country: 'España', genre: 'Rock Stoner', genreFull: 'Hardcore / Rock', debut: 2006, count: 1, countEarly: 1, countModern: 0, stage: 'early', note: 'Formación presente en el cartel fundacional de 2006.', highlights: '2006' },
-            { name: 'The Band Apart', country: 'España', genre: 'Rock Stoner', genreFull: 'Punk / Rock Alternativo', debut: 2006, count: 1, countEarly: 1, countModern: 0, stage: 'early', note: 'Parte del cartel inicial de noviembre de 2006 en Viveiro.', highlights: '2006' },
-            { name: 'Sound of Silence', country: 'España', genre: 'Metalcore', genreFull: 'Metalcore / Hardcore', debut: 2006, count: 1, countEarly: 1, countModern: 0, stage: 'early', note: 'Presentes en la primera edición del festival en 2006.', highlights: '2006' },
-            { name: 'Berri Txarrak', country: 'España', genre: 'Punk Hardcore', genreFull: 'Punk Rock / Alternative', debut: 2007, count: 6, countEarly: 2, countModern: 4, stage: 'early', note: 'Una de las bandas más ligadas a Viveiro desde los primeros años.', highlights: '2007, 2009, 2013, 2015, 2019' },
-            { name: 'Soziedad Alkoholika', country: 'España', genre: 'Heavy Thrash', genreFull: 'Thrash / Hardcore Metal', debut: 2008, count: 4, countEarly: 1, countModern: 3, stage: 'early', note: 'Debut en Viveiro en la edición de 2008 y habitual en la costa lucense.', highlights: '2008, 2012, 2017, 2023' },
-            { name: 'The Toy Dolls', country: 'Reino Unido', genre: 'Punk Hardcore', genreFull: 'Punk Rock', debut: 2009, count: 3, countEarly: 1, countModern: 2, stage: 'early', note: 'Clásico del punk británico encabezando la jornada del 31 de julio de 2009 en Celeiro.', highlights: '2009, 2014, 2018' },
-            { name: 'Mad Caddies', country: 'EE. UU.', genre: 'Punk Hardcore', genreFull: 'Ska Punk / Punk Rock', debut: 2009, count: 3, countEarly: 1, countModern: 2, stage: 'early', note: 'Ska punk californiano encabezando el 1 de agosto de 2009 en Viveiro.', highlights: '2009, 2014, 2019' },
-            { name: 'Napalm Death', country: 'Reino Unido', genre: 'Extreme Metal', genreFull: 'Grindcore / Death Metal', debut: 2009, count: 3, countEarly: 1, countModern: 2, stage: 'early', note: 'Pioneros del grindcore en el cartel de 2009 en Celeiro.', highlights: '2009, 2013, 2018' },
-            { name: 'Madball', country: 'EE. UU.', genre: 'Punk Hardcore', genreFull: 'New York Hardcore', debut: 2009, count: 3, countEarly: 1, countModern: 2, stage: 'early', note: 'Referente del NYHC en la edición de 2009.', highlights: '2009, 2014, 2019' },
-            { name: 'H2O', country: 'EE. UU.', genre: 'Punk Hardcore', genreFull: 'Melodic Hardcore', debut: 2009, count: 2, countEarly: 1, countModern: 1, stage: 'early', note: 'Hardcore melódico neoyorquino en el cartel de 2009 en Viveiro.', highlights: '2009, 2016' },
-            { name: 'Strike Anywhere', country: 'EE. UU.', genre: 'Punk Hardcore', genreFull: 'Melodic Hardcore', debut: 2009, count: 2, countEarly: 1, countModern: 1, stage: 'early', note: 'Actuación en 2009 en Celeiro.', highlights: '2009, 2015' },
-            { name: 'Ratos de Porao', country: 'Brasil', genre: 'Extreme Metal', genreFull: 'Crossover Thrash / Hardcore', debut: 2009, count: 2, countEarly: 1, countModern: 1, stage: 'early', note: 'Históricos del crossover brasileño en Viveiro 2009.', highlights: '2009, 2017' },
-            { name: 'Knuckledust', country: 'Reino Unido', genre: 'Metalcore', genreFull: 'Hardcore / Metalcore', debut: 2009, count: 2, countEarly: 1, countModern: 1, stage: 'early', note: 'Hardcore metálico británico en la edición de 2009.', highlights: '2009, 2013' },
-            { name: 'L\'Esprit du Clan', country: 'Francia', genre: 'Metalcore', genreFull: 'Hardcore / Groove Metal', debut: 2009, count: 2, countEarly: 1, countModern: 1, stage: 'early', note: 'Representación francesa en el cartel de 2009.', highlights: '2009, 2012' },
-            { name: 'The Eyes', country: 'España', genre: 'Metalcore', genreFull: 'Metalcore / Melodic Death', debut: 2009, count: 2, countEarly: 1, countModern: 1, stage: 'early', note: 'Banda barcelonesa en el cartel de 2009 en Viveiro.', highlights: '2009, 2012' },
-            { name: 'Down', country: 'EE. UU.', genre: 'Heavy Thrash', genreFull: 'Sludge / Groove Metal', debut: 2010, count: 2, countEarly: 1, countModern: 1, stage: 'early', note: 'Gran reclamo en el salto a tres días de la V Edición (2010) en Viveiro.', highlights: '2010, 2014' },
-            { name: 'Cro-Mags', country: 'EE. UU.', genre: 'Punk Hardcore', genreFull: 'Hardcore Punk', debut: 2010, count: 2, countEarly: 1, countModern: 1, stage: 'early', note: 'Leyenda del hardcore neoyorquino en el cartel de 2010.', highlights: '2010, 2017' },
-            { name: 'Angelus Apatrida', country: 'España', genre: 'Heavy Thrash', genreFull: 'Thrash Metal', debut: 2010, count: 5, countEarly: 1, countModern: 4, stage: 'early', note: 'Debut en la edición de 2010 y presencia recurrente en Viveiro.', highlights: '2010, 2014, 2017, 2022, 2025' },
+            // --- Primeros 5 años (2006–2010) ---
+            { name: 'Sick of It All', country: 'EE. UU.', genre: 'Punk Hardcore', genreFull: 'Hardcore Punk', debut: 2006, count: 4, countEarly: 2, countMid: 1, countModern: 1, stage: 'early', note: 'Cabeza de cartel de la I Edición (18 nov 2006) en Viveiro y regreso en 2010.', highlights: '2006, 2010, 2014, 2018' },
+            { name: 'Walls of Jericho', country: 'EE. UU.', genre: 'Metalcore', genreFull: 'Metalcore / Hardcore', debut: 2006, count: 2, countEarly: 2, countMid: 0, countModern: 0, stage: 'early', note: 'Presentes en la edición inaugural de 2006 y en el cartel de 2009 en Celeiro.', highlights: '2006, 2009' },
+            { name: 'Anal Hard', country: 'España', genre: 'Heavy Thrash', genreFull: 'Hardcore / Thrash Metal', debut: 2006, count: 2, countEarly: 1, countMid: 1, countModern: 0, stage: 'early', note: 'Banda de Viveiro presente desde el primer festival en 2006.', highlights: '2006, 2015' },
+            { name: 'Twenty Fighters', country: 'España', genre: 'Punk Hardcore', genreFull: 'Hardcore Punk', debut: 2006, count: 1, countEarly: 1, countMid: 0, countModern: 0, stage: 'early', note: 'Participación en la I Edición de Viveiro (18 de noviembre de 2006).', highlights: '2006' },
+            { name: 'Ofensiva', country: 'España', genre: 'Rock Stoner', genreFull: 'Hardcore / Rock', debut: 2006, count: 1, countEarly: 1, countMid: 0, countModern: 0, stage: 'early', note: 'Formación presente en el cartel fundacional de 2006.', highlights: '2006' },
+            { name: 'The Band Apart', country: 'España', genre: 'Rock Stoner', genreFull: 'Punk / Rock Alternativo', debut: 2006, count: 1, countEarly: 1, countMid: 0, countModern: 0, stage: 'early', note: 'Parte del cartel inicial de noviembre de 2006 en Viveiro.', highlights: '2006' },
+            { name: 'Sound of Silence', country: 'España', genre: 'Metalcore', genreFull: 'Metalcore / Hardcore', debut: 2006, count: 1, countEarly: 1, countMid: 0, countModern: 0, stage: 'early', note: 'Presentes en la primera edición del festival en 2006.', highlights: '2006' },
+            { name: 'Berri Txarrak', country: 'España', genre: 'Punk Hardcore', genreFull: 'Punk Rock / Alternative', debut: 2007, count: 6, countEarly: 2, countMid: 2, countModern: 2, stage: 'early', note: 'Una de las bandas más ligadas a Viveiro desde los primeros años.', highlights: '2007, 2009, 2013, 2015, 2019' },
+            { name: 'Soziedad Alkoholika', country: 'España', genre: 'Heavy Thrash', genreFull: 'Thrash / Hardcore Metal', debut: 2008, count: 4, countEarly: 1, countMid: 1, countModern: 2, stage: 'early', note: 'Debut en Viveiro en la edición de 2008 y habitual en la costa lucense.', highlights: '2008, 2012, 2017, 2023' },
+            { name: 'The Toy Dolls', country: 'Reino Unido', genre: 'Punk Hardcore', genreFull: 'Punk Rock', debut: 2009, count: 3, countEarly: 1, countMid: 1, countModern: 1, stage: 'early', note: 'Clásico del punk británico encabezando la jornada del 31 de julio de 2009 en Celeiro.', highlights: '2009, 2014, 2018' },
+            { name: 'Mad Caddies', country: 'EE. UU.', genre: 'Punk Hardcore', genreFull: 'Ska Punk / Punk Rock', debut: 2009, count: 3, countEarly: 1, countMid: 1, countModern: 1, stage: 'early', note: 'Ska punk californiano encabezando el 1 de agosto de 2009 en Viveiro.', highlights: '2009, 2014, 2019' },
+            { name: 'Napalm Death', country: 'Reino Unido', genre: 'Extreme Metal', genreFull: 'Grindcore / Death Metal', debut: 2009, count: 3, countEarly: 1, countMid: 1, countModern: 1, stage: 'early', note: 'Pioneros del grindcore en el cartel de 2009 en Celeiro.', highlights: '2009, 2013, 2018' },
+            { name: 'Madball', country: 'EE. UU.', genre: 'Punk Hardcore', genreFull: 'New York Hardcore', debut: 2009, count: 3, countEarly: 1, countMid: 1, countModern: 1, stage: 'early', note: 'Referente del NYHC en la edición de 2009.', highlights: '2009, 2014, 2019' },
+            { name: 'H2O', country: 'EE. UU.', genre: 'Punk Hardcore', genreFull: 'Melodic Hardcore', debut: 2009, count: 2, countEarly: 1, countMid: 0, countModern: 1, stage: 'early', note: 'Hardcore melódico neoyorquino en el cartel de 2009 en Viveiro.', highlights: '2009, 2016' },
+            { name: 'Strike Anywhere', country: 'EE. UU.', genre: 'Punk Hardcore', genreFull: 'Melodic Hardcore', debut: 2009, count: 2, countEarly: 1, countMid: 1, countModern: 0, stage: 'early', note: 'Actuación en 2009 en Celeiro y regreso en el tramo 2011–2015.', highlights: '2009, 2015' },
+            { name: 'Ratos de Porao', country: 'Brasil', genre: 'Extreme Metal', genreFull: 'Crossover Thrash / Hardcore', debut: 2009, count: 2, countEarly: 1, countMid: 0, countModern: 1, stage: 'early', note: 'Históricos del crossover brasileño en Viveiro 2009.', highlights: '2009, 2017' },
+            { name: 'Knuckledust', country: 'Reino Unido', genre: 'Metalcore', genreFull: 'Hardcore / Metalcore', debut: 2009, count: 2, countEarly: 1, countMid: 1, countModern: 0, stage: 'early', note: 'Hardcore metálico británico en la edición de 2009 y 2013.', highlights: '2009, 2013' },
+            { name: 'L\'Esprit du Clan', country: 'Francia', genre: 'Metalcore', genreFull: 'Hardcore / Groove Metal', debut: 2009, count: 2, countEarly: 1, countMid: 1, countModern: 0, stage: 'early', note: 'Representación francesa en el cartel de 2009 y 2012.', highlights: '2009, 2012' },
+            { name: 'The Eyes', country: 'España', genre: 'Metalcore', genreFull: 'Metalcore / Melodic Death', debut: 2009, count: 2, countEarly: 1, countMid: 1, countModern: 0, stage: 'early', note: 'Banda barcelonesa en el cartel de 2009 y 2012 en Viveiro.', highlights: '2009, 2012' },
+            { name: 'Down', country: 'EE. UU.', genre: 'Heavy Thrash', genreFull: 'Sludge / Groove Metal', debut: 2010, count: 2, countEarly: 1, countMid: 1, countModern: 0, stage: 'early', note: 'Gran reclamo en el salto a tres días de la V Edición (2010) y regreso en 2014.', highlights: '2010, 2014' },
+            { name: 'Cro-Mags', country: 'EE. UU.', genre: 'Punk Hardcore', genreFull: 'Hardcore Punk', debut: 2010, count: 2, countEarly: 1, countMid: 0, countModern: 1, stage: 'early', note: 'Leyenda del hardcore neoyorquino en el cartel de 2010.', highlights: '2010, 2017' },
+            { name: 'Angelus Apatrida', country: 'España', genre: 'Heavy Thrash', genreFull: 'Thrash Metal', debut: 2010, count: 5, countEarly: 1, countMid: 1, countModern: 3, stage: 'early', note: 'Debut en la edición de 2010 y presencia recurrente en Viveiro.', highlights: '2010, 2014, 2017, 2022, 2025' },
 
-            // --- Bandas de etapas posteriores (2011–2026) ---
-            { name: 'Vita Imana', country: 'España', genre: 'Heavy Thrash', genreFull: 'Groove / Tribal Metal', debut: 2011, count: 4, countEarly: 0, countModern: 4, stage: 'modern', note: 'Directo arrollador habitual en los escenarios de Viveiro.', highlights: '2011, 2016, 2019, 2022' },
-            { name: 'Crisix', country: 'España', genre: 'Heavy Thrash', genreFull: 'Thrash Metal', debut: 2011, count: 5, countEarly: 0, countModern: 5, stage: 'modern', note: 'Referente del thrash estatal con múltiples citas en Viveiro.', highlights: '2011, 2013, 2016, 2019, 2023' },
-            { name: 'Gojira', country: 'Francia', genre: 'Heavy Thrash', genreFull: 'Progressive / Groove Metal', debut: 2013, count: 4, countEarly: 0, countModern: 4, stage: 'modern', note: 'Uno de los grandes favoritos del público del Resurrection Fest.', highlights: '2013, 2016, 2019, 2023' },
-            { name: 'Trivium', country: 'EE. UU.', genre: 'Metalcore', genreFull: 'Metalcore / Heavy Metal', debut: 2011, count: 3, countEarly: 0, countModern: 3, stage: 'modern', note: 'Potencia metalcore y heavy moderno en múltiples ediciones.', highlights: '2011, 2018, 2022' },
-            { name: 'Parkway Drive', country: 'Australia', genre: 'Metalcore', genreFull: 'Melodic Metalcore', debut: 2012, count: 3, countEarly: 0, countModern: 3, stage: 'modern', note: 'Crecimiento espectacular en Viveiro hasta encabezar en gran formato.', highlights: '2012, 2016, 2019' },
-            { name: 'Architects', country: 'Reino Unido', genre: 'Metalcore', genreFull: 'Metalcore', debut: 2015, count: 3, countEarly: 0, countModern: 3, stage: 'modern', note: 'Referente del metalcore británico en la etapa moderna.', highlights: '2015, 2018, 2023' },
-            { name: 'Kvelertak', country: 'Noruega', genre: 'Rock Stoner', genreFull: 'Black \'n\' Roll / Hardcore', debut: 2012, count: 3, countEarly: 0, countModern: 3, stage: 'modern', note: 'Energía desbordante y mezcla de rock, punk y metal extremo.', highlights: '2012, 2017, 2024' },
-            { name: 'Behemoth', country: 'Polonia', genre: 'Extreme Metal', genreFull: 'Blackened Death Metal', debut: 2015, count: 3, countEarly: 0, countModern: 3, stage: 'modern', note: 'Espectáculo visual y metal extremo de primer nivel en Viveiro.', highlights: '2015, 2019, 2023' },
-            { name: 'Bring Me the Horizon', country: 'Reino Unido', genre: 'Metalcore', genreFull: 'Alternative Metal / Metalcore', debut: 2016, count: 2, countEarly: 0, countModern: 2, stage: 'modern', note: 'Cabeza de cartel de gran impacto en la etapa reciente.', highlights: '2016, 2024' },
-            { name: 'Slipknot', country: 'EE. UU.', genre: 'Heavy Thrash', genreFull: 'Nu Metal / Groove Metal', debut: 2019, count: 2, countEarly: 0, countModern: 2, stage: 'modern', note: 'Dos visitas históricas encabezando el festival en Viveiro.', highlights: '2019, 2023' },
-            { name: 'Ghost', country: 'Suecia', genre: 'Rock Stoner', genreFull: 'Occult Rock / Heavy Metal', debut: 2016, count: 2, countEarly: 0, countModern: 2, stage: 'modern', note: 'Gran puesta en escena en sus citas en Viveiro.', highlights: '2016, 2023' },
-            { name: 'Mastodon', country: 'EE. UU.', genre: 'Rock Stoner', genreFull: 'Progressive Sludge Metal', debut: 2015, count: 2, countEarly: 0, countModern: 2, stage: 'modern', note: 'Riffs progresivos y sludge de referencia en el cartel.', highlights: '2015, 2022' },
-            { name: 'Bad Religion', country: 'EE. UU.', genre: 'Punk Hardcore', genreFull: 'Punk Rock / Melodic Hardcore', debut: 2017, count: 2, countEarly: 0, countModern: 2, stage: 'modern', note: 'Leyenda del punk californiano en Viveiro.', highlights: '2017, 2024' },
-            { name: 'Cannibal Corpse', country: 'EE. UU.', genre: 'Extreme Metal', genreFull: 'Death Metal', debut: 2014, count: 2, countEarly: 0, countModern: 2, stage: 'modern', note: 'Institución del death metal en el festival.', highlights: '2014, 2022' },
-            { name: 'Su Ta Gar', country: 'España', genre: 'Heavy Thrash', genreFull: 'Heavy / Thrash Metal', debut: 2012, count: 2, countEarly: 0, countModern: 2, stage: 'modern', note: 'Pioneros del metal en euskera presentes en Viveiro.', highlights: '2012, 2022' },
-            { name: 'Avenged Sevenfold', country: 'EE. UU.', genre: 'Metalcore', genreFull: 'Heavy Metal / Metalcore', debut: 2018, count: 2, countEarly: 0, countModern: 2, stage: 'modern', note: 'Cabeza de cartel estadounidense en su paso por Viveiro.', highlights: '2018, 2024' }
+            // --- Siguientes 5 años (2011–2015) ---
+            { name: 'Vita Imana', country: 'España', genre: 'Heavy Thrash', genreFull: 'Groove / Tribal Metal', debut: 2011, count: 4, countEarly: 0, countMid: 1, countModern: 3, stage: 'mid', note: 'Debut en 2011 y directo arrollador habitual en los escenarios de Viveiro.', highlights: '2011, 2016, 2019, 2022' },
+            { name: 'Crisix', country: 'España', genre: 'Heavy Thrash', genreFull: 'Thrash Metal', debut: 2011, count: 5, countEarly: 0, countMid: 2, countModern: 3, stage: 'mid', note: 'Debut en 2011 y referente del thrash estatal con múltiples citas en Viveiro.', highlights: '2011, 2013, 2016, 2019, 2023' },
+            { name: 'Trivium', country: 'EE. UU.', genre: 'Metalcore', genreFull: 'Metalcore / Heavy Metal', debut: 2011, count: 3, countEarly: 0, countMid: 1, countModern: 2, stage: 'mid', note: 'Debut en 2011 con potencia metalcore y heavy moderno en Viveiro.', highlights: '2011, 2018, 2022' },
+            { name: 'Parkway Drive', country: 'Australia', genre: 'Metalcore', genreFull: 'Melodic Metalcore', debut: 2012, count: 3, countEarly: 0, countMid: 1, countModern: 2, stage: 'mid', note: 'Debut en 2012 y crecimiento espectacular en Viveiro hasta encabezar.', highlights: '2012, 2016, 2019' },
+            { name: 'Kvelertak', country: 'Noruega', genre: 'Rock Stoner', genreFull: 'Black \'n\' Roll / Hardcore', debut: 2012, count: 3, countEarly: 0, countMid: 1, countModern: 2, stage: 'mid', note: 'Debut en 2012 con energía desbordante de rock, punk y metal extremo.', highlights: '2012, 2017, 2024' },
+            { name: 'Su Ta Gar', country: 'España', genre: 'Heavy Thrash', genreFull: 'Heavy / Thrash Metal', debut: 2012, count: 2, countEarly: 0, countMid: 1, countModern: 1, stage: 'mid', note: 'Pioneros del metal en euskera presentes en Viveiro desde 2012.', highlights: '2012, 2022' },
+            { name: 'Gojira', country: 'Francia', genre: 'Heavy Thrash', genreFull: 'Progressive / Groove Metal', debut: 2013, count: 4, countEarly: 0, countMid: 1, countModern: 3, stage: 'mid', note: 'Debut en 2013 y uno de los grandes favoritos del público en Viveiro.', highlights: '2013, 2016, 2019, 2023' },
+            { name: 'Cannibal Corpse', country: 'EE. UU.', genre: 'Extreme Metal', genreFull: 'Death Metal', debut: 2014, count: 2, countEarly: 0, countMid: 1, countModern: 1, stage: 'mid', note: 'Institución del death metal en el festival desde la edición de 2014.', highlights: '2014, 2022' },
+            { name: 'Architects', country: 'Reino Unido', genre: 'Metalcore', genreFull: 'Metalcore', debut: 2015, count: 3, countEarly: 0, countMid: 1, countModern: 2, stage: 'mid', note: 'Debut en la edición de 2015 y referente del metalcore británico en Viveiro.', highlights: '2015, 2018, 2023' },
+            { name: 'Behemoth', country: 'Polonia', genre: 'Extreme Metal', genreFull: 'Blackened Death Metal', debut: 2015, count: 3, countEarly: 0, countMid: 1, countModern: 2, stage: 'mid', note: 'Debut en 2015 con espectáculo visual y metal extremo en Viveiro.', highlights: '2015, 2019, 2023' },
+            { name: 'Mastodon', country: 'EE. UU.', genre: 'Rock Stoner', genreFull: 'Progressive Sludge Metal', debut: 2015, count: 2, countEarly: 0, countMid: 1, countModern: 1, stage: 'mid', note: 'Debut en 2015 con riffs progresivos y sludge de referencia.', highlights: '2015, 2022' },
+
+            // --- Etapa posterior (2016–2026) ---
+            { name: 'Bring Me the Horizon', country: 'Reino Unido', genre: 'Metalcore', genreFull: 'Alternative Metal / Metalcore', debut: 2016, count: 2, countEarly: 0, countMid: 0, countModern: 2, stage: 'modern', note: 'Cabeza de cartel de gran impacto en la etapa reciente.', highlights: '2016, 2024' },
+            { name: 'Ghost', country: 'Suecia', genre: 'Rock Stoner', genreFull: 'Occult Rock / Heavy Metal', debut: 2016, count: 2, countEarly: 0, countMid: 0, countModern: 2, stage: 'modern', note: 'Gran puesta en escena en sus citas en Viveiro.', highlights: '2016, 2023' },
+            { name: 'Bad Religion', country: 'EE. UU.', genre: 'Punk Hardcore', genreFull: 'Punk Rock / Melodic Hardcore', debut: 2017, count: 2, countEarly: 0, countMid: 0, countModern: 2, stage: 'modern', note: 'Leyenda del punk californiano en Viveiro.', highlights: '2017, 2024' },
+            { name: 'Avenged Sevenfold', country: 'EE. UU.', genre: 'Metalcore', genreFull: 'Heavy Metal / Metalcore', debut: 2018, count: 2, countEarly: 0, countMid: 0, countModern: 2, stage: 'modern', note: 'Cabeza de cartel estadounidense en su paso por Viveiro.', highlights: '2018, 2024' },
+            { name: 'Slipknot', country: 'EE. UU.', genre: 'Heavy Thrash', genreFull: 'Nu Metal / Groove Metal', debut: 2019, count: 2, countEarly: 0, countMid: 0, countModern: 2, stage: 'modern', note: 'Dos visitas históricas encabezando el festival en Viveiro.', highlights: '2019, 2023' }
         ];
 
         let attendanceChartInstance = null;
@@ -934,7 +993,8 @@
 
         function getFilteredHistoricalData() {
             if (currentTimeRange === 'early') return historicalData.filter(d => d.era === 'early');
-            if (currentTimeRange === 'modern') return historicalData.filter(d => d.era === 'modern');
+            if (currentTimeRange === 'mid') return historicalData.filter(d => d.era === 'mid');
+            if (currentTimeRange === 'modern') return historicalData.filter(d => parseInt(d.year) >= 2015);
             return historicalData;
         }
 
@@ -951,6 +1011,7 @@
             const barColors = dataset.map(d => {
                 if (d.year === '2020') return 'rgba(148, 163, 184, 0.25)';
                 if (parseInt(d.year) <= 2010) return 'rgba(245, 158, 11, 0.85)';
+                if (parseInt(d.year) <= 2015) return 'rgba(234, 88, 12, 0.88)';
                 return currentAttendanceMode === 'total' ? 'rgba(217, 30, 42, 0.88)' : 'rgba(245, 158, 11, 0.88)';
             });
 
@@ -1041,7 +1102,7 @@
 
         function setTimeRange(range) {
             currentTimeRange = range;
-            ['all', 'early', 'modern'].forEach(r => {
+            ['all', 'early', 'mid', 'modern'].forEach(r => {
                 const btn = document.getElementById(`btn-range-${r}`);
                 btn.className = r === range
                     ? 'px-2.5 py-1.5 rounded text-xs font-semibold transition bg-res-gold text-black shadow cursor-pointer'
@@ -1244,7 +1305,7 @@
 
         function setGenreEra(era) {
             currentGenreEra = era;
-            ['all', 'classic', 'modern'].forEach(e => {
+            ['all', 'classic', 'mid', 'modern'].forEach(e => {
                 const btn = document.getElementById(`btn-genre-era-${e}`);
                 btn.className = e === era
                     ? 'px-2.5 py-1.5 rounded text-xs font-semibold bg-res-crimson text-white shadow transition cursor-pointer'
@@ -1290,6 +1351,12 @@
                     .filter(b => b.countEarly > 0)
                     .sort((a, b) => b.countEarly - a.countEarly || a.name.localeCompare(b.name))
                     .map(b => ({ ...b, displayCount: b.countEarly }));
+            }
+            if (currentBandRankFilter === 'mid') {
+                return [...historicalBands]
+                    .filter(b => b.countMid > 0)
+                    .sort((a, b) => b.countMid - a.countMid || a.name.localeCompare(b.name))
+                    .map(b => ({ ...b, displayCount: b.countMid }));
             }
             if (currentBandRankFilter === 'modern') {
                 return [...historicalBands]
@@ -1362,7 +1429,7 @@
 
         function setBandRankingFilter(filter) {
             currentBandRankFilter = filter;
-            ['all', 'early', 'modern'].forEach(f => {
+            ['all', 'early', 'mid', 'modern'].forEach(f => {
                 const btn = document.getElementById(`btn-rank-${f}`);
                 btn.className = f === filter
                     ? 'px-3 py-1.5 rounded text-xs font-semibold bg-res-gold text-black shadow transition cursor-pointer'
